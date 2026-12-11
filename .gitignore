@@ -1,4 +1,11 @@
 out/
+.idea/libraries/
+.idea/compiler.xml
+
+# Gradle: caché local y clases compiladas
+bloque-2/crud-pokemon/.gradle/
+bloque-2/crud-pokemon/build/
+bloque-2/crud-pokemon/data/*.db
 # Default ignored files
 /shelf/
 /workspace.xml

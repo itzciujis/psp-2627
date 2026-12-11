@@ -15,7 +15,6 @@
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/examen-practicas/05-escaneo-fotos" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/examen-practicas/06-laboratorio-analisis" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/01-crear-hilos" isTestSource="false" />
-
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/02-memoria-compartida-problema" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/03-memoria-compartida-solucion" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/04-memoria-compartida-lock" isTestSource="false" />
@@ -28,6 +27,7 @@
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/11-distribuido-archivo" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/12-distribuido-json" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/bloque-1/tema-1/ejemplos/0-abstract" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/bloque-2/crud-pokemon" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
